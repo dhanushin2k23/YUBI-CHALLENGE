@@ -1,8 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** S Dhanush <FULL NAME>
-**Institution & Roll Identifier:** VIT Bhopal University |  23BCE11429<ROLL NUMBER>
-**GitHub Repository Link:** https://github.com/dhanushin2k23/YUBI-CHALLENGE.git<URL>
-**Target Commit Hash:** 10d73f5616b6eb781f7a504d36fdcd51345a4d71<SHA>
+**Candidate Name:** ARAV ACHARI <FULL NAME>
+**Institution & Roll Identifier:** VIT Bhopal University |  23BCE11788<ROLL NUMBER>
+**GitHub Repository Link:** https://github.com/gryFFind0r28/yubi-project.git<URL>
+**Target Commit Hash:** ebd2b3b30f9b6bdf02a77dc9d6c54b45c97b9ce9<SHA>
 
 ## 1. Problem Definition
 Price fixed-coupon bonds deterministically from market inputs (yield or zero curve) under term-sheet conventions: day-count, coupon schedule, accrued interest, clean/dirty price, yield inversion, risk, and a demand-elasticity estimate.
